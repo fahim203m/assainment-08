@@ -1,0 +1,32 @@
+{
+  "tiles": [
+    {
+      "id":1,
+      "title": "Ceramic Blue Tile",
+      "description": "Premium ceramic tile with blue glaze finish",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+      "category": "ceramic",
+      "price": 45.99,
+      "currency": "USD",
+      "dimensions": "60x60 cm",
+      "material": "Ceramic",
+      "inStock": true,
+      "creator": "Tile Studio",
+      "tags": ["Blue", "Minimalist"]
+    },
+    {
+      "id":2,
+      "title": "Marble White Tile",
+      "description": "Luxury marble finish tile",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+      "category": "marble",
+      "price": 60,
+      "currency": "USD",
+      "dimensions": "80x80 cm",
+      "material": "Marble",
+      "inStock": true,
+      "creator": "Modern Tiles",
+      "tags": ["White", "Luxury"]
+    }
+  ]
+}
